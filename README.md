@@ -1,23 +1,29 @@
 # santys-tours-api — Backend
 
-API REST de Santy's Tours Barcelona. Desarrollado por Iván (DAM).
+API REST de **Brisora Experience** (Barcelona). Desarrollado por Iván (DAM).
+
+> Nombre de carpeta/repo heredado del nombre provisional del proyecto; pendiente de renombrar. La marca pública es **Brisora Experience**.
+
+## Estado actual
+
+**Esqueleto.** Rutas, controladores, migración y seed creados; la lógica de negocio está en TODO y solo `/health` está implementado. El frontend funciona hoy con datos mock, sin depender de esta API. La integración real arranca cuando la API esté operativa.
 
 ## Stack
 - **Node.js** + **Express**
 - **TypeScript**
-- **MySQL** (local) / **AWS RDS** (producción)
+- **MySQL** — local en desarrollo; **MySQL en la propia EC2 para el MVP**, migración a **AWS RDS** en una fase posterior *(decisión 2026-07-29)*
 
 ## Endpoints MVP
 
-| Método | Ruta | Descripción |
-|--------|------|-------------|
-| GET | `/api/experiences` | Listar todas las experiencias |
-| GET | `/api/experiences/:slug` | Detalle de una experiencia |
-| POST | `/api/bookings` | Crear una reserva |
-| POST | `/api/payments/checkout` | Iniciar sesión de pago Stripe |
-| POST | `/api/payments/webhook` | Webhook de Stripe |
-| POST | `/api/contact` | Formulario de contacto |
-| GET | `/health` | Health check |
+| Método | Ruta | Descripción | Estado |
+|--------|------|-------------|--------|
+| GET | `/health` | Health check | ✅ Implementado |
+| GET | `/api/experiences` | Listar todas las experiencias | ⬜ Esqueleto |
+| GET | `/api/experiences/:slug` | Detalle de una experiencia | ⬜ Esqueleto |
+| POST | `/api/bookings` | Crear una reserva | ⬜ Esqueleto |
+| POST | `/api/payments/checkout` | Iniciar sesión de pago Stripe | ⬜ Esqueleto |
+| POST | `/api/payments/webhook` | Webhook de Stripe | ⬜ Esqueleto |
+| POST | `/api/contact` | Formulario de contacto | ⬜ Esqueleto |
 
 ## Inicio rápido
 
@@ -41,6 +47,8 @@ npm run dev
 
 La API arranca en `http://localhost:4000`.
 
+> ⚠️ **Precios desactualizados en el seed:** `database/seeds/001_initial_data.sql` contiene los precios antiguos. Los correctos están decididos (ver `02-Documentación/Tours y precios y nombres.txt`) y su corrección está pendiente de ejecutar, tanto aquí como en el frontend.
+
 ## Estructura
 
 ```
@@ -59,5 +67,4 @@ database/
 
 ## Relación con el frontend
 
-Este repo solo contiene la API. El frontend (repo `santys-tours-web`) consume esta API.
-Debe estar corriendo en `http://localhost:4000` para que el frontend funcione en local.
+Este repo solo contiene la API. El frontend (`santys-tours-web`) la consumirá exclusivamente a través de los endpoints de la tabla anterior. Mientras la API siga en esqueleto, el frontend arranca igualmente usando sus datos mock.
