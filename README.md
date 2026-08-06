@@ -47,7 +47,7 @@ npm run dev
 
 La API arranca en `http://localhost:4000`.
 
-> ⚠️ **Precios desactualizados en el seed:** `database/seeds/001_initial_data.sql` contiene los precios antiguos. Los correctos están decididos (ver `02-Documentación/Tours y precios y nombres.txt`) y su corrección está pendiente de ejecutar, tanto aquí como en el frontend.
+> Los siete precios simples del seed se actualizaron el 04-ago-2026 (`0c37ea5`). El Yacht **sigue a 120 € en el seed** porque el modelo SQL solo representa un precio por experiencia y todavía no modela sus dos franjas; debe coordinarse con Iván antes de implementar catálogo y reservas.
 
 ## Estructura
 
