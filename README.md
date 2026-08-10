@@ -1,8 +1,6 @@
-# santys-tours-api — Backend
+# brisora-api — Backend
 
 API REST de **Brisora Experience** (Barcelona). Desarrollado por Iván (DAM).
-
-> Nombre de carpeta/repo heredado del nombre provisional del proyecto; pendiente de renombrar. La marca pública es **Brisora Experience**.
 
 ## Estado actual
 
@@ -67,4 +65,4 @@ database/
 
 ## Relación con el frontend
 
-Este repo solo contiene la API. El frontend (`santys-tours-web`) la consumirá exclusivamente a través de los endpoints de la tabla anterior. Mientras la API siga en esqueleto, el frontend arranca igualmente usando sus datos mock.
+Este repo solo contiene la API. El frontend (`brisora-web`) la consumirá exclusivamente a través de los endpoints de la tabla anterior. Mientras la API siga en esqueleto, el frontend arranca igualmente usando sus datos mock.
