@@ -1,5 +1,5 @@
 -- ============================================================
--- Santy's Tours Barcelona — Schema inicial MVP
+-- Brisora Experience Barcelona — Schema inicial MVP
 -- Versión 0.1 | Junio 2026
 -- ============================================================
 

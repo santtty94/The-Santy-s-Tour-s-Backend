@@ -1,5 +1,5 @@
 -- ============================================================
--- Santy's Tours — Datos iniciales (seed)
+-- Brisora Experience — Datos iniciales (seed)
 -- Primer partner + 8 experiencias del catálogo inicial
 -- ============================================================
 
