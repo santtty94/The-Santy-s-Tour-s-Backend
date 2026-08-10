@@ -3,11 +3,11 @@
 -- Versión 0.1 | Junio 2026
 -- ============================================================
 
-CREATE DATABASE IF NOT EXISTS santys_tours
+CREATE DATABASE IF NOT EXISTS brisora
   CHARACTER SET utf8mb4
   COLLATE utf8mb4_unicode_ci;
 
-USE santys_tours;
+USE brisora;
 
 -- ─── PARTNERS ────────────────────────────────────────────────
 CREATE TABLE partners (

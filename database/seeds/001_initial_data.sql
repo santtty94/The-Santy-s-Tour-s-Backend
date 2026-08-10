@@ -3,7 +3,7 @@
 -- Primer partner + 8 experiencias del catálogo inicial
 -- ============================================================
 
-USE santys_tours;
+USE brisora;
 
 -- ─── CATEGORÍAS ──────────────────────────────────────────────
 INSERT INTO categories (slug, name_es, name_en, name_it) VALUES

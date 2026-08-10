@@ -39,7 +39,7 @@ cp .env.example .env
 mysql -u root -p < database/migrations/001_initial_schema.sql
 
 # Cargar datos iniciales (8 experiencias)
-mysql -u root -p santys_tours < database/seeds/001_initial_data.sql
+mysql -u root -p brisora < database/seeds/001_initial_data.sql
 
 # Arrancar en desarrollo
 npm run dev
